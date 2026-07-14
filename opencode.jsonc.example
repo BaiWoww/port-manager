@@ -1,0 +1,22 @@
+{
+  // opencode MCP 接入示例 - 本机端口管理器
+  //
+  // 使用方式:
+  //   1. 将此片段合并到你的 opencode 配置:
+  //      - 全局: ~/.config/opencode/opencode.jsonc
+  //      - 项目级: <项目>/.opencode/opencode.json
+  //   2. command[0] 必须指向本项目 venv 的 python.exe，确保依赖可用。
+  //      下面使用相对路径，要求 opencode 的工作目录为本项目根目录；
+  //      若使用全局配置，请替换为 python.exe 的绝对路径。
+  //   3. 路径中的反斜杠需转义为 \\。
+  "mcp": {
+    "port-manager": {
+      "type": "local",
+      "command": [
+        ".venv\\Scripts\\python.exe",
+        "run_mcp.py"
+      ],
+      "enabled": true
+    }
+  }
+}
